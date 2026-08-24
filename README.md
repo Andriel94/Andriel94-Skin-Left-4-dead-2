@@ -9,8 +9,13 @@ Primeira versão do meu modelo de VTuber portado para o **Left 4 Dead 2**. Esta 
 ## 📸 Screenshot
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/1333901552355643503/1541305631427010570/image.png?ex=6a8d1c3a&is=6a8bcaba&hm=683b0b7de0d27167d770102bccbcb83cd8156248919174d7c694217094354817&=&format=webp&quality=lossless&width=1280&height=720" width="400">
-  <img src="LINK_DA_FOTO_2" width="400">
+  <img src="https://media.discordapp.net/attachments/1333901552355643503/1541305631427010570/image.png?ex=6a8d1c3a&is=6a8bcaba&hm=683b0b7de0d27167d770102bccbcb83cd8156248919174d7c694217094354817&=&format=webp&quality=lossless&width=1280&height=720" width="800">
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/515899956167573527/1541345643073638452/2026081.JPG?ex=6a8d417e&is=6a8beffe&hm=82f4c7d6472742e7ad65ae16d60ca0010ff7a286200998187cd59d0c1cfdc43b&=&format=webp&width=1280&height=720" width="800">
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/515899956167573527/1541345659041484840/2026082.JPG?ex=6a8d4181&is=6a8bf001&hm=df32a21b16d81dcd207218aef94571cf5633f2f00cccd60c13a26c45e3b8fbc6&=&format=webp&width=1280&height=720" width="800">
 </p>
 
 ---
