@@ -26,7 +26,7 @@ Primeira versão do meu modelo de VTuber portado para o **Left 4 Dead 2**. Esta 
 
 ### Ellis
 
-[Download](LINK_DO_DOWNLOAD_ELLIS)
+[Download](https://github.com/Andriel94/Andriel94-Skin-Left-4-dead-2/archive/refs/heads/main.zip)
 
 </td>
 
